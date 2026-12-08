@@ -1,0 +1,772 @@
+{
+  "faculty": [
+    {
+      "name": "Ms. Girija Nair",
+      "department": "English",
+      "role": "Head of Department"
+    },
+    {
+      "name": "Ms. Saino Susan Baby",
+      "department": "English",
+      "role": "Faculty member"
+    },
+    {
+      "name": "Ms. Merin Jacob",
+      "department": "English",
+      "role": "Faculty member"
+    },
+    {
+      "name": "Ms. Lovely Elias",
+      "department": "English",
+      "role": "Faculty member"
+    },
+    {
+      "name": "Ms. Bindu Thomas",
+      "department": "English",
+      "role": "Faculty member"
+    },
+    {
+      "name": "Ms. Sandra Sukumaran",
+      "department": "English",
+      "role": "Faculty member"
+    },
+    {
+      "name": "Ms. Dinsha Unnikrishnan",
+      "department": "English",
+      "role": "Faculty member"
+    },
+    {
+      "name": "Ms. Suman John",
+      "department": "English",
+      "role": "Faculty member"
+    },
+    {
+      "name": "Ms. Ani Augustine",
+      "department": "Mathematics",
+      "role": "Head of Department"
+    },
+    {
+      "name": "Mr. Aju Ninan Joseph",
+      "department": "Mathematics",
+      "role": "Faculty member"
+    },
+    {
+      "name": "Ms. Anjana N",
+      "department": "Mathematics",
+      "role": "Faculty member"
+    },
+    {
+      "name": "Ms. Niceymol Abraham",
+      "department": "Mathematics",
+      "role": "Faculty member"
+    },
+    {
+      "name": "Ms. Mini Varghese",
+      "department": "Mathematics",
+      "role": "Faculty member"
+    },
+    {
+      "name": "Ms. Geetha Devi",
+      "department": "Mathematics",
+      "role": "Faculty member"
+    },
+    {
+      "name": "Ms. Sunitha K Raju",
+      "department": "Mathematics",
+      "role": "Faculty member"
+    },
+    {
+      "name": "Ms. Susan Chandy",
+      "department": "Mathematics",
+      "role": "Faculty member"
+    },
+    {
+      "name": "Ms. Suma P Varghese",
+      "department": "Mathematics",
+      "role": "Faculty member"
+    },
+    {
+      "name": "Ms. Joby C Joseph",
+      "department": "Science",
+      "role": "Head of Department"
+    },
+    {
+      "name": "Ms. Syga Thomas",
+      "department": "Science",
+      "role": "Faculty member"
+    },
+    {
+      "name": "Ms. Mary S Kuruvilla",
+      "department": "Science",
+      "role": "Faculty member"
+    },
+    {
+      "name": "Ms. Priya Baby K",
+      "department": "Science",
+      "role": "Faculty member"
+    },
+    {
+      "name": "Ms. Priya Suneesh",
+      "department": "Science",
+      "role": "Faculty member"
+    },
+    {
+      "name": "Ms. Shanthimol K.S",
+      "department": "Science",
+      "role": "Faculty member"
+    },
+    {
+      "name": "Ms. Reji B",
+      "department": "Science",
+      "role": "Faculty member"
+    },
+    {
+      "name": "Ms. Elsy Eapen",
+      "department": "Science",
+      "role": "Faculty member"
+    },
+    {
+      "name": "Ms. Vinaya K Varughese",
+      "department": "Science",
+      "role": "Faculty member"
+    },
+    {
+      "name": "Ms. Lissy Mathew",
+      "department": "Social Science",
+      "role": "Head of Department"
+    },
+    {
+      "name": "Ms. Merin Alex",
+      "department": "Social Science",
+      "role": "Faculty member"
+    },
+    {
+      "name": "Ms. Suni George",
+      "department": "Social Science",
+      "role": "Faculty member"
+    },
+    {
+      "name": "Ms. Anuja K",
+      "department": "Social Science",
+      "role": "Faculty member"
+    },
+    {
+      "name": "Ms. Reena Mary Mani",
+      "department": "Social Science",
+      "role": "Faculty member"
+    },
+    {
+      "name": "Ms. Lince P J",
+      "department": "Social Science",
+      "role": "Faculty member"
+    },
+    {
+      "name": "Ms. Mollykutty Sebastian",
+      "department": "Social Science",
+      "role": "Faculty member"
+    },
+    {
+      "name": "Ms. Sandya K",
+      "department": "Social Science",
+      "role": "Faculty member"
+    },
+    {
+      "name": "Ms. Lince P G",
+      "department": "Social Science",
+      "role": "Faculty member"
+    },
+    {
+      "name": "Ms. Shiby Elizabeth Varghese",
+      "department": "Social Science",
+      "role": "Faculty member"
+    },
+    {
+      "name": "Ms. Gracy K P",
+      "department": "Hindi",
+      "role": "Head of Department"
+    },
+    {
+      "name": "Ms. Bincy Andrews",
+      "department": "Hindi",
+      "role": "Faculty member"
+    },
+    {
+      "name": "Ms. Bini Mathew",
+      "department": "Hindi",
+      "role": "Faculty member"
+    },
+    {
+      "name": "Ms. Rinimol Thomas",
+      "department": "Hindi",
+      "role": "Faculty member"
+    },
+    {
+      "name": "Ms. Geetha P.V",
+      "department": "Malayalam",
+      "role": "Head of Department"
+    },
+    {
+      "name": "Ms. Deepa V",
+      "department": "Malayalam",
+      "role": "Faculty member"
+    },
+    {
+      "name": "Ms. Sindhu K G",
+      "department": "Malayalam",
+      "role": "Faculty member"
+    },
+    {
+      "name": "Ms. Mini John",
+      "department": "Malayalam",
+      "role": "Faculty member"
+    },
+    {
+      "name": "Ms. Sajila S",
+      "department": "Computer Science",
+      "role": "Head of Department"
+    },
+    {
+      "name": "Ms. Elizabeth Thomas",
+      "department": "Computer Science",
+      "role": "Vice Principal (published listing)"
+    },
+    {
+      "name": "Ms. Sherin Tom Joseph",
+      "department": "Computer Science",
+      "role": "Faculty member"
+    },
+    {
+      "name": "Ms. Deeja Abraham",
+      "department": "Computer Science",
+      "role": "Faculty member"
+    },
+    {
+      "name": "Fr. Manju John",
+      "department": "Special Education",
+      "role": "Faculty member"
+    },
+    {
+      "name": "Mr. Raju T.C",
+      "department": "Co-curricular Activities",
+      "role": "Physical Education"
+    },
+    {
+      "name": "Ms. Renjini B Nair",
+      "department": "Co-curricular Activities",
+      "role": "Music"
+    },
+    {
+      "name": "Ms. Shyni K Thomas",
+      "department": "Co-curricular Activities",
+      "role": "Work Education"
+    },
+    {
+      "name": "Ms. Soumya Syam",
+      "department": "Co-curricular Activities",
+      "role": "Physical Education"
+    },
+    {
+      "name": "Ms. Aleyamma Mathew",
+      "department": "Co-curricular Activities",
+      "role": "Librarian"
+    },
+    {
+      "name": "Mrs. Sruthimol K S",
+      "department": "Co-curricular Activities",
+      "role": "Librarian"
+    },
+    {
+      "name": "Ms. Sangeetha Mathew",
+      "department": "Kindergarten",
+      "role": "Faculty member"
+    },
+    {
+      "name": "Ms. Anumol Jacob",
+      "department": "Kindergarten",
+      "role": "Faculty member"
+    },
+    {
+      "name": "Ms. Mettilda Fariah",
+      "department": "Kindergarten",
+      "role": "Faculty member"
+    },
+    {
+      "name": "Ms. Sajitha Joseph",
+      "department": "Kindergarten",
+      "role": "Faculty member"
+    },
+    {
+      "name": "Ms. Sosamma Abraham",
+      "department": "Kindergarten",
+      "role": "Faculty member"
+    },
+    {
+      "name": "Ms. Savitha Alex",
+      "department": "Kindergarten",
+      "role": "Faculty member"
+    },
+    {
+      "name": "Ms. Jisha Jacob",
+      "department": "Kindergarten",
+      "role": "Faculty member"
+    },
+    {
+      "name": "Ms. Simjamol Abraham",
+      "department": "Kindergarten",
+      "role": "Faculty member"
+    },
+    {
+      "name": "Ms. Serin P Rajan",
+      "department": "Kindergarten",
+      "role": "Faculty member"
+    },
+    {
+      "name": "Ms. Rejanny Manoj Thomas",
+      "department": "Kindergarten",
+      "role": "Faculty member"
+    }
+  ],
+  "disclosures": [
+    {
+      "id": 1,
+      "title": "Affiliation or Upgradation Letter",
+      "category": "Certificates",
+      "source": "https://bmmschoolpampady.co.in/submenudisplay/AFFILIATION",
+      "pdf": "https://weblaravelpubitems01.s3.ap-south-1.amazonaws.com/bmmschoolpampady/local/images/2023-06-27-052141.pdf"
+    },
+    {
+      "id": 2,
+      "title": "Trust Registration or Renewal Certificate",
+      "category": "Certificates",
+      "source": "https://bmmschoolpampady.co.in/submenudisplay/TRUST%20REGISTRATION",
+      "pdf": "https://weblaravelpubitems01.s3.ap-south-1.amazonaws.com/bmmschoolpampady/local/images/2022-05-30-061525.pdf"
+    },
+    {
+      "id": 3,
+      "title": "No Objection Certificate",
+      "category": "Certificates",
+      "source": "https://bmmschoolpampady.co.in/submenudisplay/NOC",
+      "pdf": "https://weblaravelpubitems01.s3.ap-south-1.amazonaws.com/bmmschoolpampady/local/images/2022-03-18-072925.PDF"
+    },
+    {
+      "id": 4,
+      "title": "Recognition Certificate",
+      "category": "Certificates",
+      "source": "https://bmmschoolpampady.co.in/submenudisplay/PRIOR",
+      "pdf": "https://weblaravelpubitems01.s3.ap-south-1.amazonaws.com/bmmschoolpampady/local/images/2022-09-19-040633.pdf"
+    },
+    {
+      "id": 5,
+      "title": "Building Safety Certificate",
+      "category": "Certificates",
+      "source": "https://bmmschoolpampady.co.in/submenudisplay/BUILDING%20FITNESS",
+      "pdf": "https://weblaravelpubitems01.s3.ap-south-1.amazonaws.com/bmmschoolpampady/local/images/2026-07-09-143941.pdf"
+    },
+    {
+      "id": 6,
+      "title": "Fire Safety Certificate",
+      "category": "Certificates",
+      "source": "https://bmmschoolpampady.co.in/submenudisplay/FIRE%20AND%20SAFETY",
+      "pdf": "https://weblaravelpubitems01.s3.ap-south-1.amazonaws.com/bmmschoolpampady/local/images/2026-05-11-095220.pdf"
+    },
+    {
+      "id": 7,
+      "title": "Water, Health and Sanitation Certificates",
+      "category": "Certificates",
+      "source": "https://bmmschoolpampady.co.in/submenudisplay/WATER",
+      "pdf": "https://weblaravelpubitems01.s3.ap-south-1.amazonaws.com/bmmschoolpampady/local/images/2026-07-09-144537.pdf"
+    },
+    {
+      "id": 8,
+      "title": "Non-Proprietary Self Affidavit",
+      "category": "Certificates",
+      "source": "https://bmmschoolpampady.co.in/submenudisplay/NON%20PROPRIETARY",
+      "pdf": "https://weblaravelpubitems01.s3.ap-south-1.amazonaws.com/bmmschoolpampady/local/images/2022-05-30-062733.pdf"
+    },
+    {
+      "id": 9,
+      "title": "Teachers’ Training Details",
+      "category": "Certificates",
+      "source": "https://bmmschoolpampady.co.in/submenudisplay/TEACHER%202021-22",
+      "pdf": "https://weblaravelpubitems01.s3.ap-south-1.amazonaws.com/bmmschoolpampady/local/images/2026-05-11-112938.pdf"
+    },
+    {
+      "id": 10,
+      "title": "Parent–Teacher Association",
+      "category": "School information",
+      "source": "https://bmmschoolpampady.co.in/submenudisplay/PTA",
+      "pdf": null
+    },
+    {
+      "id": 11,
+      "title": "Fee-Setting Norms",
+      "category": "School information",
+      "source": "https://bmmschoolpampady.co.in/submenudisplay/NORMS%20OF%20FEE",
+      "pdf": "https://weblaravelpubitems01.s3.ap-south-1.amazonaws.com/bmmschoolpampady/local/images/2022-05-27-062907.pdf"
+    },
+    {
+      "id": 12,
+      "title": "School Fee Structure",
+      "category": "School information",
+      "source": "https://bmmschoolpampady.co.in/submenudisplay/FEE%20STRUCTURE",
+      "pdf": null
+    },
+    {
+      "id": 13,
+      "title": "School Management Committee",
+      "category": "School information",
+      "source": "https://bmmschoolpampady.co.in/submenudisplay/SMC",
+      "pdf": "https://weblaravelpubitems01.s3.ap-south-1.amazonaws.com/bmmschoolpampady/local/images/2022-05-27-074229.pdf"
+    },
+    {
+      "id": 14,
+      "title": "Textbook List and Declaration",
+      "category": "School information",
+      "source": "https://bmmschoolpampady.co.in/submenudisplay/TEXT%20BOOK",
+      "pdf": "https://weblaravelpubitems01.s3.ap-south-1.amazonaws.com/bmmschoolpampady/local/images/2026-07-09-144919.pdf"
+    },
+    {
+      "id": 15,
+      "title": "Academic Calendar",
+      "category": "School information",
+      "source": "https://bmmschoolpampady.co.in/submenudisplay/CALENDAR",
+      "pdf": "https://weblaravelpubitems01.s3.ap-south-1.amazonaws.com/bmmschoolpampady/local/images/2026-07-09-145412.pdf"
+    },
+    {
+      "id": 16,
+      "title": "Annual Report",
+      "category": "School information",
+      "source": "https://bmmschoolpampady.co.in/submenudisplay/REPORT",
+      "pdf": "https://weblaravelpubitems01.s3.ap-south-1.amazonaws.com/bmmschoolpampady/local/images/2026-07-09-145258.pdf"
+    },
+    {
+      "id": 17,
+      "title": "Faculty List",
+      "category": "School information",
+      "source": "https://bmmschoolpampady.co.in/submenudisplay/STAFF2022-23",
+      "pdf": "https://weblaravelpubitems01.s3.ap-south-1.amazonaws.com/bmmschoolpampady/local/images/2026-07-09-151616.pdf"
+    },
+    {
+      "id": 18,
+      "title": "School Results",
+      "category": "School information",
+      "source": "https://bmmschoolpampady.co.in/submenudisplay/RESULT%202020",
+      "pdf": null
+    },
+    {
+      "id": 19,
+      "title": "Mandatory Disclosure Document",
+      "category": "School information",
+      "source": "https://bmmschoolpampady.co.in/submenudisplay/MANDATORY",
+      "pdf": "https://weblaravelpubitems01.s3.ap-south-1.amazonaws.com/bmmschoolpampady/local/images/2022-05-30-111000.pdf"
+    },
+    {
+      "id": 20,
+      "title": "Transfer Certificate Format",
+      "category": "School information",
+      "source": "https://bmmschoolpampady.co.in/submenudisplay/TC%20FORMAT",
+      "pdf": "https://weblaravelpubitems01.s3.ap-south-1.amazonaws.com/bmmschoolpampady/local/images/2022-05-28-062509.pdf"
+    },
+    {
+      "id": 21,
+      "title": "OASIS Report",
+      "category": "School information",
+      "source": "https://bmmschoolpampady.co.in/submenudisplay/OASIS%20REPORT",
+      "pdf": "https://weblaravelpubitems01.s3.ap-south-1.amazonaws.com/bmmschoolpampady/local/images/2026-07-13-120922.pdf"
+    },
+    {
+      "id": 22,
+      "title": "School Curriculum",
+      "category": "School information",
+      "source": "https://bmmschoolpampady.co.in/submenudisplay/SCHOOL%20CURRICULUM",
+      "pdf": "https://weblaravelpubitems01.s3.ap-south-1.amazonaws.com/bmmschoolpampady/local/images/2026-07-10-131807.pdf"
+    },
+    {
+      "id": 23,
+      "title": "Self Certification",
+      "category": "School information",
+      "source": "https://bmmschoolpampady.co.in/submenudisplay/SELF%20CERTIFICATION",
+      "pdf": "https://weblaravelpubitems01.s3.ap-south-1.amazonaws.com/bmmschoolpampady/local/images/2022-05-31-072254.pdf"
+    }
+  ],
+  "forms": [
+    {
+      "title": "Admission application · LKG to IX",
+      "category": "Forms",
+      "pdf": "https://weblaravelpubitems01.s3.ap-south-1.amazonaws.com/bmmschoolpampady/local/images/2021-01-19-115337.pdf",
+      "local": "admission-lkg-ix.pdf",
+      "source": "https://bmmschoolpampady.co.in/submenudisplay/ADMISSION"
+    },
+    {
+      "title": "Admission application · Class XI",
+      "category": "Forms",
+      "pdf": "https://weblaravelpubitems01.s3.ap-south-1.amazonaws.com/bmmschoolpampady/local/images/2021-01-19-115354.pdf",
+      "local": "admission-class-xi.pdf",
+      "source": "https://bmmschoolpampady.co.in/submenudisplay/ADMISSION"
+    },
+    {
+      "title": "Transfer certificate application",
+      "category": "Forms",
+      "pdf": "https://weblaravelpubitems01.s3.ap-south-1.amazonaws.com/bmmschoolpampady/local/images/2024-03-05-045230.pdf",
+      "local": null,
+      "source": "https://bmmschoolpampady.co.in/submenudisplay/DOWNLOAD%20FORMS"
+    },
+    {
+      "title": "Leave application",
+      "category": "Forms",
+      "pdf": "https://weblaravelpubitems01.s3.ap-south-1.amazonaws.com/bmmschoolpampady/local/images/2021-01-22-070206.pdf",
+      "local": null,
+      "source": "https://bmmschoolpampady.co.in/submenudisplay/DOWNLOAD%20FORMS"
+    }
+  ],
+  "books": [
+    {
+      "title": "My Evergreen Memories",
+      "href": "https://drive.google.com/file/d/1fQ-7w7BffVfu1ih_CDHelfO_VzCNOHsG/view?usp=sharing",
+      "category": "English",
+      "format": "Reading"
+    },
+    {
+      "title": "Living in the world of Dreams",
+      "href": "https://drive.google.com/file/d/12KyNR2QFqxWrqAb5g2lZ9F_7riJKLz5j/view?usp=sharing",
+      "category": "English",
+      "format": "Reading"
+    },
+    {
+      "title": "A Journey To Kashmir",
+      "href": "https://drive.google.com/file/d/12umf3nSkHb4XpssoJXkHFcm_DaRx_rPJ/view?usp=sharing",
+      "category": "English",
+      "format": "Reading"
+    },
+    {
+      "title": "It's Normal But...",
+      "href": "https://drive.google.com/file/d/128pqOYB6pMWIhxmitv00wVrjcZTq6_lk/view?usp=sharing",
+      "category": "English",
+      "format": "Reading"
+    },
+    {
+      "title": "THE TALES OF MY DREAMS",
+      "href": "https://drive.google.com/file/d/16W7XTU5t2y5U6cmPlhbbJO1mtZB8A1vs/view?usp=sharing",
+      "category": "English",
+      "format": "Reading"
+    },
+    {
+      "title": "INTO THE WILD",
+      "href": "https://drive.google.com/file/d/12wt7mPz2tzhEpFDGGZFrOknEyhtq93_U/view?usp=sharing",
+      "category": "English",
+      "format": "Reading"
+    },
+    {
+      "title": "Tree of Stories",
+      "href": "https://drive.google.com/file/d/12hAhmH8bk_MkEBgavYS2WWnMgO2h8Ak7/view?usp=sharing",
+      "category": "English",
+      "format": "Reading"
+    },
+    {
+      "title": "In the Valley",
+      "href": "https://drive.google.com/file/d/1-Vn4tjhWfRvHcMdzhW-uiA-Gp2W7Yohq/view?usp=sharing",
+      "category": "English",
+      "format": "Reading"
+    },
+    {
+      "title": "The Way To The Good",
+      "href": "https://drive.google.com/file/d/1-zvxvJQ46vk3gqdQe79uPFyeUMMYmswf/view?usp=sharing",
+      "category": "English",
+      "format": "Reading"
+    },
+    {
+      "title": "Generation Glitch",
+      "href": "https://drive.google.com/file/d/12fc11g3z8eBxI2aiBHfKAV_S7WJXLVNw/view?usp=sharing",
+      "category": "English",
+      "format": "Reading"
+    },
+    {
+      "title": "Generation Glitch · audio",
+      "href": "https://drive.google.com/file/d/11myg04Ib1e1TKxDPl7XV3eADUguQT9ry/view?usp=sharing",
+      "category": "English",
+      "format": "Audio"
+    },
+    {
+      "title": "THE RISE OF THE GUARDIAN",
+      "href": "https://drive.google.com/file/d/12v03M8I9P86yHDAIpCzFVq2uN1ScNg1a/view?usp=sharing",
+      "category": "English",
+      "format": "Reading"
+    },
+    {
+      "title": "FROM THE HEART",
+      "href": "https://drive.google.com/file/d/134T12V67LTFAkA5O4bH9pX9bpfCEsQoU/view?usp=sharing",
+      "category": "English",
+      "format": "Reading"
+    },
+    {
+      "title": "THE PIXIE DIARRIES",
+      "href": "https://drive.google.com/file/d/135uwxhvJES_fv-o164BopfX4qzas6HbF/view?usp=sharing",
+      "category": "English",
+      "format": "Reading"
+    },
+    {
+      "title": "Fantasy",
+      "href": "https://drive.google.com/file/d/13EL4yRiqpss8pU_KpojDAYGhJ2W6nl2b/view?usp=sharing",
+      "category": "English",
+      "format": "Reading"
+    },
+    {
+      "title": "MOMENTS OF LIFE",
+      "href": "https://drive.google.com/file/d/12456fvTVqTzMqbo4_lHGCkW6Bk1cANNm/view?usp=sharing",
+      "category": "English",
+      "format": "Reading"
+    },
+    {
+      "title": "Explore With Joy",
+      "href": "https://drive.google.com/file/d/1-TJ_DPACyRI0DJbDtEvR_SolDNjJt-1C/view?usp=sharing",
+      "category": "English",
+      "format": "Reading"
+    },
+    {
+      "title": "THE PHENOMENAL DUO",
+      "href": "https://drive.google.com/file/d/14rjj-Bh5tO1ffCicu02Wwdgs3b7oQ0bg/view?usp=sharing",
+      "category": "English",
+      "format": "Reading"
+    },
+    {
+      "title": "DREAM DROPLETS",
+      "href": "https://drive.google.com/file/d/12tBoShwQOGYXzJOpd4aQ2HOpi_Wr7864/view?usp=sharing",
+      "category": "English",
+      "format": "Reading"
+    },
+    {
+      "title": "The Alley",
+      "href": "https://drive.google.com/file/d/1-8Bpswg35pQwZNUDF4kv_fD0pnF1jTIb/view?usp=sharing",
+      "category": "English",
+      "format": "Reading"
+    },
+    {
+      "title": "BOTTOMLESS",
+      "href": "https://drive.google.com/file/d/12S6h-UEoXeeLQAfKRKElkPn1jV_4tpqr/view?usp=sharing",
+      "category": "English",
+      "format": "Reading"
+    },
+    {
+      "title": "Precious Time",
+      "href": "https://drive.google.com/file/d/12ZJdIVOhBtcAw9kbZsfxifEh9lcdkGoP/view?usp=sharing",
+      "category": "English",
+      "format": "Reading"
+    },
+    {
+      "title": "Beloved",
+      "href": "https://drive.google.com/file/d/12Uw3ydiPyFaywmmAMOUDUy4OmalSk44d/view?usp=drive_link",
+      "category": "English",
+      "format": "Reading"
+    },
+    {
+      "title": "Power of Wisdom",
+      "href": "https://drive.google.com/file/d/12i7YQgyNlCfB8rAzTdpsBMgHfWRyuoO4/view?usp=sharing",
+      "category": "English",
+      "format": "Reading"
+    },
+    {
+      "title": "Aspects of Life",
+      "href": "https://drive.google.com/file/d/1-Us1jCQO2r3_0Argb5TPPyqRY03WDzpD/view?usp=drive_link",
+      "category": "English",
+      "format": "Reading"
+    },
+    {
+      "title": "My Life in Class 6 A",
+      "href": "https://drive.google.com/file/d/11Rg7eEpwRVlkhlnX0P6l4azYZ6mSUf6H/view?usp=sharing",
+      "category": "English",
+      "format": "Reading"
+    },
+    {
+      "title": "World of Love",
+      "href": "https://drive.google.com/file/d/12w8l4x5S_jUEipjUK1fKHkQ6OnSWM7sd/view?usp=drive_link",
+      "category": "English",
+      "format": "Reading"
+    },
+    {
+      "title": "ADAM AND HIS CAT",
+      "href": "https://drive.google.com/file/d/11KOoNwyVGeI6KgxiwZXEKSAK62BWyFnq/view?usp=sharing",
+      "category": "English",
+      "format": "Reading"
+    },
+    {
+      "title": "Pink Blossom",
+      "href": "https://drive.google.com/file/d/158PO9PcrGPXVO9jc_ynGN84CQ4CvT-cy/view?usp=sharing",
+      "category": "English",
+      "format": "Reading"
+    },
+    {
+      "title": "WaterFall",
+      "href": "https://drive.google.com/file/d/1yrqHYPJUosdFhL02WvVHx4D0kkFZQnZI/view?usp=sharing",
+      "category": "English",
+      "format": "Reading"
+    },
+    {
+      "title": "Bachpan",
+      "href": "https://drive.google.com/file/d/19CBCEr-dmuZftwR-6ezCY-VrxzOe3S99/view?usp=sharing",
+      "category": "Hindi",
+      "format": "Reading"
+    },
+    {
+      "title": "നറുമലരുകൾ",
+      "href": "https://drive.google.com/file/d/1P-KW2_UVtwe9LOA4-KqSbJd8kSqTkdNt/view?usp=sharing",
+      "category": "Malayalam",
+      "format": "Reading"
+    },
+    {
+      "title": "Book",
+      "href": "https://drive.google.com/file/d/18CevB5uATXeITKA0HY-uwhhx-jsLO_Sw/view?usp=sharing",
+      "category": "English",
+      "format": "Reading"
+    },
+    {
+      "title": "മിഴികൾ",
+      "href": "https://drive.google.com/file/d/1-vUTTIbsZ8YihEzRg6XDmPmBok6TUl_N/view?usp=sharing",
+      "category": "Malayalam",
+      "format": "Reading"
+    },
+    {
+      "title": "കാവൽ",
+      "href": "https://drive.google.com/file/d/1200oR1jtyZIWLj8ctzy7PAqFwUpzTQ7L/view?usp=sharing",
+      "category": "Malayalam",
+      "format": "Reading"
+    }
+  ],
+  "magazines": [
+    {
+      "title": "2022-23",
+      "href": "https://drive.google.com/file/d/1IsPPdWm4EGhyii6qgEBrZGKNMvsC0Ns8/view?usp=sharing",
+      "category": "Magazine"
+    },
+    {
+      "title": "2023-24",
+      "href": "https://drive.google.com/file/d/1GGCsMZPLzd6LNpkWxVUNSo33x7X4RvEv/view?usp=sharing",
+      "category": "Magazine"
+    },
+    {
+      "title": "2024-25",
+      "href": "https://drive.google.com/file/d/1zbOo6w4jAVJWLYS_Qg6kcYjpr0BVSbaf/view?usp=drivesdk",
+      "category": "Magazine"
+    },
+    {
+      "title": "2025-26",
+      "href": "https://drive.google.com/file/d/1ZL33qquUsJf2ViJbCty8zx-zljH89Kgl/view?usp=sharing",
+      "category": "Magazine"
+    }
+  ],
+  "videos": [
+    {
+      "title": "Bhavasudha · school video",
+      "href": "https://www.youtube.com/shorts/-ECZwaG9qEU",
+      "source": "https://bmmschoolpampady.co.in/submenudisplay/news3",
+      "embed": "https://www.youtube-nocookie.com/embed/-ECZwaG9qEU"
+    },
+    {
+      "title": "BMM school activities",
+      "href": "https://youtu.be/ErcOrPNUBL8",
+      "source": "https://bmmschoolpampady.co.in/submenudisplay/activities",
+      "embed": "https://www.youtube-nocookie.com/embed/ErcOrPNUBL8"
+    }
+  ],
+  "map": "https://www.google.com/maps/embed?pb=%211m18%211m12%211m3%211d62951.45634696214%212d76.59667926708485%213d9.555034890034248%212m3%211f0%212f0%213f0%213m2%211i1024%212i768%214f13.1%213m3%211m2%211s0x3b062dfce5823d6f%3A0x3a3595d3e203b7e1%212sBMM+Higher+Secondary+School%215e0%213m2%211sen%212sin%214v1610967667089%215m2%211sen%212sin",
+  "annualReport": "https://weblaravelpubitems01.s3.ap-south-1.amazonaws.com/bmmschoolpampady/local/images/2026-06-11-153308.pdf"
+}

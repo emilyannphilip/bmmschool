@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BMM School design wireframes</title>
+<style>
+:root{color:#142b45;background:#f8f5ee;font-family:system-ui,sans-serif}
+body{margin:0 auto;padding:36px 18px;max-width:1240px}h1,h2{font-family:Georgia,serif}p{max-width:70ch}
+main{display:grid;grid-template-columns:minmax(0,2.3fr) minmax(270px,1fr);gap:24px;align-items:start}
+article,aside{background:white;border:1px solid #ded8cd;border-radius:12px;padding:15px;min-width:0}
+.screen{display:grid;gap:8px}.bar,.row,.media,.half,.footer{padding:14px;border:1px solid #ded8cd;border-radius:8px;background:#f8f5ee}
+.bar{background:#142b45;color:white}.admissions{background:#7b2539;color:white}.split{display:grid;grid-template-columns:7fr 5fr;gap:8px}
+.media{min-height:70px;background:#e6eaf0}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.footer{background:#142b45;color:white}
+.mobile .split,.mobile .three{grid-template-columns:1fr}.mobile .stats{grid-template-columns:repeat(2,1fr)}
+@media(max-width:780px){main{grid-template-columns:1fr}.split,.three{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}}
+</style>
+<h1>BMM School wireframes</h1>
+<p>The homepage leads from admissions and parent services to heritage, programmes, campus life and outcomes. Inner pages share breadcrumbs and action links. Resource pages prioritise document filters and metadata, while stage pages use editorial stories and related links.</p>
+<main>
+<article><h2>Desktop · 12-column grid</h2><div class="screen">
+<div class="bar">Contact details · Fee Payment · Transfer Certificate · Search</div>
+<div class="row">Official crest and name · Main navigation · Apply Now</div>
+<div class="split"><div class="media">Hero title, supporting copy, Admissions and Campus CTAs</div><div class="media">Authentic BMM campus photograph</div></div>
+<div class="row admissions">Dated admission announcement and Apply Now</div>
+<div class="row">Admissions · Payment · Calendar · Circulars · TC · Downloads</div>
+<div class="split"><div class="media">Welcome and heritage story</div><div class="media">Campus photo and founding date</div></div>
+<div class="stats"><div class="half">Founding year</div><div class="half">Affiliation</div><div class="half">Faculty data</div><div class="half">Enrolment data</div></div>
+<div class="row">Five stage links and photography</div>
+<div class="split"><div class="row">Why choose BMM</div><div class="row">Principal’s message</div></div>
+<div class="three"><div class="media">Campus facilities</div><div class="row">Academic results</div><div class="media">Life at BMM</div></div>
+<div class="three"><div class="row">News and circulars</div><div class="media">Campus visit</div><div class="row">Testimonials</div></div>
+<div class="row admissions">Admissions actions</div><div class="footer">Footer links · Address · Contacts · Policies</div>
+</div></article>
+<aside><h2>Mobile · prioritised flow</h2><div class="screen mobile">
+<div class="bar">Call · Fees · TC</div><div class="row">Crest and school name · Menu</div>
+<div class="media">Campus photo · Hero · Stacked actions</div>
+<div class="row admissions">Admission announcement</div><div class="row">Six quick-access links in two columns</div>
+<div class="row">Welcome and heritage</div><div class="stats"><div class="half">Founding year</div><div class="half">Affiliation</div><div class="half">Faculty data</div><div class="half">Enrolment data</div></div>
+<div class="row">Five programme cards</div><div class="row">School values · Principal</div>
+<div class="media">Facilities · Results · Campus Life</div><div class="row">News · Campus visit · Testimonials</div>
+<div class="row admissions">Admissions actions</div><div class="footer">Stacked resource links and contact details</div>
+</div></aside></main>
